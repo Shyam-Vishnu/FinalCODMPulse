@@ -1,0 +1,29 @@
+
+:root{--bg:#0f1220;--fg:#eff3ff;--panel:#171a2b;--card:#1e2236;--muted:#9aa4c7;--accent:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:#0b0e1a;color:#e9ecff;font-family:Inter,system-ui,Arial,sans-serif}
+.bar{display:flex;align-items:center;gap:20px;justify-content:space-between;padding:16px 20px;background:#0f1220;color:#fff}
+.tabs button{background:#27305a;border:none;color:#eaf0ff;padding:8px 12px;margin-right:8px;border-radius:999px;cursor:pointer}
+.tabs button:hover{background:#36427a}
+.updated{color:#9aa4c7;font-size:12px}
+.grid{max-width:1100px;margin:20px auto;padding:0 12px}
+.panel{background:#12172a;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:16px}
+.panel-h{display:flex;align-items:center;justify-content:space-between;color:#fff}
+.note{color:#9aa4c7}
+.divider{height:6px;border-radius:6px;background:linear-gradient(90deg,#263054,#151a30)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.col{background:#0f1426;border:1px solid #1f2642;border-radius:12px;padding:12px}
+.list{margin-top:10px;display:flex;flex-direction:column;gap:10px}
+.card{background:#131a33;border:1px solid #242c56;border-radius:10px;padding:10px}
+.card a{color:#cfe2ff;text-decoration:none}
+.card small{color:#8b95c0}
+.foot{padding:20px;text-align:center;color:#8fa1d1}
+/* chat */
+.chatbox{position:fixed;bottom:16px;right:16px;width:320px;background:#0f1426;border:1px solid #1f2642;border-radius:12px;box-shadow:0 20px 40px rgba(0,0,0,.5);display:flex;flex-direction:column;overflow:hidden}
+.chat-header{background:#1a2040;color:#eaf0ff;padding:10px 12px;font-weight:600}
+.chat-body{height:260px;overflow:auto;padding:10px;display:flex;flex-direction:column;gap:8px}
+.msg{background:#151c39;border:1px solid #262f63;color:#e7ecff;padding:8px;border-radius:8px}
+.msg.me{background:#263163;border-color:#3a4a8f;align-self:flex-end}
+.chat-input{display:flex;gap:6px;padding:10px;border-top:1px solid #1f2642}
+.chat-input input{flex:1;padding:8px;border-radius:6px;border:1px solid #2b356b;background:#0a1030;color:#eaf0ff}
+.chat-input button{background:#2c6dff;border:none;color:white;padding:8px 12px;border-radius:6px;cursor:pointer}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.chatbox{width:94%;right:3%}}

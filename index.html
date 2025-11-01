@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mobile FPS Community Pulse</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="bar">
+  <h1>Mobile FPS Community Pulse</h1>
+  <nav class="tabs">
+    <button onclick="switchGame('CODM')">CODM</button>
+    <button onclick="switchGame('PUBG')">PUBG Mobile</button>
+    <button onclick="switchGame('FreeFire')">Free Fire</button>
+    <button onclick="switchGame('Delta')">Delta Force</button>
+    <button onclick="switchGame('Compare')">Compare</button>
+  </nav>
+  <div class="updated" id="updated"></div>
+</header>
+
+<main class="grid">
+  <section class="panel">
+    <div class="panel-h">
+      <h2 id="title">Call of Duty: Mobile</h2>
+      <span class="note">Community sentiment, latest posts & news.</span>
+    </div>
+    <div class="divider"></div>
+    <div class="cols">
+      <div class="col">
+        <h3>Latest Posts</h3>
+        <small>Reddit + X (Threads optional)</small>
+        <div id="posts" class="list">Loading...</div>
+      </div>
+      <div class="col">
+        <h3>News</h3>
+        <small>Latest headlines</small>
+        <div id="newsList" class="list">Loading...</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Chatbox -->
+<div class="chatbox" id="chat">
+  <div class="chat-header">Ask Pulse (AI)</div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-input">
+    <input id="chatQ" type="text" placeholder="Ask about CODM, PUBG, Free Fire..."/>
+    <button onclick="ask()">Send</button>
+  </div>
+</div>
+
+<footer class="foot">
+  <span>Static UI + Cloudflare Worker proxies. OpenAI-powered chat on server.</span>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
